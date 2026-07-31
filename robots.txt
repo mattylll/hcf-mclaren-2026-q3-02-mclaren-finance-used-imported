@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hcf-mclaren-2026-q3-02-mclaren-finance-used-imported.zeabur.app/sitemap.xml
+Sitemap: https://hcf-mclaren-2026-q3-02-mclaren.zeabur.app/sitemap.xml
